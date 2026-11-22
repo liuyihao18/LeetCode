@@ -2649,6 +2649,9 @@
     <ClCompile Include="3331_修改后子树的大小.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="2124_检查是否所有A都在B之前.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="cpp.hint" />

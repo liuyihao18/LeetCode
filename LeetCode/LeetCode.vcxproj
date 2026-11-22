@@ -430,6 +430,7 @@
     <ClCompile Include="210_课程表_II.cpp" />
     <ClCompile Include="2116_判断一个括号字符串是否有效.cpp" />
     <ClCompile Include="211_添加与搜索单词-数据结构设计.cpp" />
+    <ClCompile Include="2124_检查是否所有A都在B之前.cpp" />
     <ClCompile Include="212_单词搜索Ⅱ.cpp" />
     <ClCompile Include="2138_将字符串拆分为若干长度为k的组.cpp" />
     <ClCompile Include="2140_解决智力问题.cpp" />
