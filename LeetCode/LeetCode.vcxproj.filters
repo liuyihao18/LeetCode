@@ -2655,6 +2655,9 @@
     <ClCompile Include="3947_购买最多物品数目_II.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="2076_处理含限制条件的好友请求.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="cpp.hint" />

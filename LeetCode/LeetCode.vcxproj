@@ -418,6 +418,7 @@
     <ClCompile Include="2069_模拟行走机器人_II.cpp" />
     <ClCompile Include="2070_每一个查询的最大美丽值.cpp" />
     <ClCompile Include="2073_买票需要的时间.cpp" />
+    <ClCompile Include="2076_处理含限制条件的好友请求.cpp" />
     <ClCompile Include="2078_两栋颜色不同且距离最远的房子.cpp" />
     <ClCompile Include="207_课程表.cpp" />
     <ClCompile Include="2080_区间内查询数字的频率.cpp" />
