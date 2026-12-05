@@ -670,6 +670,7 @@
     <ClCompile Include="3541_找到频率最高的元音和辅音.cpp" />
     <ClCompile Include="3558_给边赋权值的方案数_I.cpp" />
     <ClCompile Include="3559_给边赋权值的方案数_II.cpp" />
+    <ClCompile Include="3561_移除相邻字符.cpp" />
     <ClCompile Include="3567_子矩阵的最小绝对差.cpp" />
     <ClCompile Include="357_统计各位数字都不同的数字个数.cpp" />
     <ClCompile Include="3612_用特殊操作处理字符串_I.cpp" />

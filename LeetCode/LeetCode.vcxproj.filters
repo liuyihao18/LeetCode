@@ -2658,6 +2658,9 @@
     <ClCompile Include="2076_处理含限制条件的好友请求.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="3561_移除相邻字符.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="cpp.hint" />
