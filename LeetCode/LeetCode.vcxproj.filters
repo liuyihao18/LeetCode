@@ -2664,6 +2664,9 @@
     <ClCompile Include="3732_一次替换后的三元素最大乘积.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="1844_将所有数字用字符替换.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="cpp.hint" />
